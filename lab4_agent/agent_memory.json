@@ -1,0 +1,78 @@
+[
+  {
+    "type": "human",
+    "content": "Tôi muốn đi du lịch"
+  },
+  {
+    "type": "ai",
+    "content": "Bạn muốn đi đâu và với ngân sách bao nhiêu?"
+  },
+  {
+    "type": "human",
+    "content": "xin chào, tôi muốn đi du lịch nhưng chưa biết đi đâu"
+  },
+  {
+    "type": "ai",
+    "content": "Chào bạn! Không sao cả, có rất nhiều địa điểm thú vị ở Việt Nam. Bạn có muốn khám phá những bãi biển, núi non hay các thành phố lớn không? Hoặc bạn đã có một vài ý tưởng nào chưa?"
+  },
+  {
+    "type": "human",
+    "content": "tôi muốn đặt khách sạn"
+  },
+  {
+    "type": "ai",
+    "content": "Tuyệt vời! Bạn đã chọn được thành phố nào để đặt khách sạn chưa? Nếu có, bạn cũng hãy cho mình biết ngân sách của bạn để mình tìm được lựa chọn phù hợp nhé!"
+  },
+  {
+    "type": "human",
+    "content": "tìm giúp tôi chuyến bay từ hà nội đi đà nẵng"
+  },
+  {
+    "type": "ai",
+    "content": "Bạn có thể cho mình biết dự kiến ngày bạn sẽ bay từ Hà Nội đến Đà Nẵng không?"
+  },
+  {
+    "type": "human",
+    "content": "hôm nay"
+  },
+  {
+    "type": "ai",
+    "content": "Dưới đây là các chuyến bay từ Hà Nội đến Đà Nẵng hôm nay:\n\n- **Vietnam Airlines**: 06:00 - 07:20 (1,450,000đ)\n- **Vietnam Airlines**: 14:00 - 15:20 (2,800,000đ)\n- **VietJet Air**: 08:30 - 09:50 (890,000đ)\n- **Bamboo Airways**: 11:00 - 12:20 (1,200,000đ)\n\nBạn đã chọn được chuyến bay nào chưa? Hoặc bạn có thể cho mình biết ngân sách tổng để mình có thể giúp bạn tìm khách sạn phù hợp?"
+  },
+  {
+    "type": "human",
+    "content": "tôi ở hà nội, muốn đi phú quốc 2 đêm, budget 5 triệu , tư vấn giúp"
+  },
+  {
+    "type": "ai",
+    "content": "Dưới đây là gợi ý cho chuyến đi từ Hà Nội đến Phú Quốc của bạn:\n\n- **Chuyến bay**: \n  - **VietJet Air**: 10:00 - 12:15 (1,350,000đ)\n  \n- **Khách sạn**: \n  - **9Station Hostel**: 2 sao, 200,000đ/đêm, Dương Đông, rating 4.5 (2 đêm: 400,000đ)\n  - **Sol by Meliá**: 4 sao, 1,500,000đ/đêm, Bãi Trường, rating 4.2 (2 đêm: 3,000,000đ) - vượt ngân sách nhưng rất tiện nghi! \n  - **Lahana Resort**: 3 sao, 800,000đ/đêm, Dương Đông, rating 4.0 (2 đêm: 1,600,000đ)\n\n- **Tổng chi phí ước tính**: \n  - Nếu chọn 9Station Hostel: **3,350,000đ** (còn lại 1,650,000đ)\n  - Nếu chọn Sol by Meliá: **4,350,000đ** (còn lại 650,000đ)\n  - Nếu chọn Lahana Resort: **3,950,000đ** (còn lại 1,050,000đ)\n\n- **Gợi ý thêm**: Bạn có thể lựa chọn khách sạn tùy theo sở thích và mức độ thoải mái mà bạn muốn. Hoặc nếu bạn muốn tìm thêm lựa chọn khác nữa thì cứ cho mình biết nhé! Bạn đã chọn được chuyến bay và khách sạn nào chưa?"
+  },
+  {
+    "type": "human",
+    "content": "giải giúp tôi bài lập trình về linked list"
+  },
+  {
+    "type": "ai",
+    "content": "Xin lỗi, mình không thể trợ giúp về lập trình hoặc các bài tập liên quan đến công nghệ. Nhưng nếu bạn cần thông tin hoặc tư vấn về du lịch, mình rất vui lòng giúp đỡ! Bạn có muốn tìm thêm thông tin về chuyến đi của bạn không?"
+  },
+  {
+    "type": "human",
+    "content": "budget 50 triệu, đi phú quốc 7 đêm, bay trong hôm nay"
+  },
+  {
+    "type": "ai",
+    "content": "Dưới đây là gợi ý cho chuyến đi từ Hà Nội đến Phú Quốc của bạn:\n\n- **Chuyến bay**: \n  - **Vietnam Airlines**: 07:00 - 09:15 (2,100,000đ)\n  - **VietJet Air**: 10:00 - 12:15 (1,350,000đ)\n  - **VietJet Air**: 16:00 - 18:15 (1,100,000đ)\n\n- **Khách sạn**: \n  - **9Station Hostel**: 200,000đ/đêm, Dương Đông, rating 4.5 (7 đêm: 1,400,000đ)\n  - **Vinpearl Resort**: 3,500,000đ/đêm, Bãi Dài, rating 4.4 (7 đêm: 24,500,000đ)\n  - **Sol by Meliá**: 1,500,000đ/đêm, Bãi Trường, rating 4.2 (7 đêm: 10,500,000đ)\n  - **Lahana Resort**: 800,000đ/đêm, Dương Đông, rating 4.0 (7 đêm: 5,600,000đ)\n\n- **Tổng chi phí ước tính**: \n  - Nếu chọn 9Station Hostel: \n    - **Chi phí**: 1,400,000đ (khách sạn) + 2,100,000đ (chuyến bay) = 3,500,000đ (còn lại 46,500,000đ)\n  - Nếu chọn Vinpearl Resort: \n    - **Chi phí**: 24,500,000đ (khách sạn) + 2,100,000đ (chuyến bay) = 26,600,000đ (còn lại 23,400,000đ)\n  - Nếu chọn Sol by Meliá: \n    - **Chi phí**: 10,500,000đ (khách sạn) + 2,100,000đ (chuyến bay) = 12,600,000đ (còn lại 37,400,000đ)\n  - Nếu chọn Lahana Resort: \n    - **Chi phí**: 5,600,000đ (khách sạn) + 2,100,000đ (chuyến bay) = 7,700,000đ (còn lại 42,300,000đ)\n\n- **Gợi ý thêm**: Bạn có thể chọn chuyến bay và khách sạn phù hợp với sở thích và ngân sách của mình. Nếu bạn đã chọn được gì, hãy cho mình biết để mình hỗ trợ bạn tiếp nhé!"
+  },
+  {
+    "type": "human",
+    "content": "hãy chọn lựa chọn luxury nhất cho tôi"
+  },
+  {
+    "type": "ai",
+    "content": ""
+  },
+  {
+    "type": "ai",
+    "content": "Dưới đây là lựa chọn \"luxury\" nhất cho chuyến đi của bạn từ Hà Nội đến Phú Quốc:\n\n- **Chuyến bay**: \n  - **Vietnam Airlines**: 07:00 - 09:15 (2,100,000đ)\n\n- **Khách sạn**: \n  - **Vinpearl Resort**: 5 sao, 3,500,000đ/đêm, Bãi Dài, rating 4.4 (7 đêm: 24,500,000đ)\n\n- **Tổng chi phí ước tính**: \n  - **Chi phí**: 24,500,000đ (khách sạn) + 2,100,000đ (chuyến bay) = 26,600,000đ\n  - **Số tiền còn lại**: 50,000,000đ - 26,600,000đ = 23,400,000đ\n\n- **Gợi ý thêm**: Đây là một lựa chọn tuyệt vời với sự thoải mái và sang trọng. Nếu bạn đã quyết định, hãy cho mình biết để mình giúp bạn tiến hành đặt vé và khách sạn nhé!"
+  }
+]
